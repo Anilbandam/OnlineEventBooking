@@ -1,6 +1,6 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "installCommand": "npm install --production=false",
+  "installCommand": "rm -rf node_modules package-lock.json && npm install",
   "framework": "vite"
 }
